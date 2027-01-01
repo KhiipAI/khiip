@@ -1,9 +1,11 @@
 # Khiip
 
-**This is the official Khiip repository.**
+**Capture the web. Own your copy.**
 
-> Khiip's self-hosted distribution is paused while we restructure how Khiip ships.
-> Existing installs keep working, and released versions remain AGPL.
-> If you're affected, email jason@khiip.com — more when it's ready.
+Give your AI a link, and Khiip saves the page as a note on your Mac.
 
-**Website:** [khiip.com](https://khiip.com) · **Docs:** [docs.khiip.com](https://docs.khiip.com)
+**Khiip isn't open yet.** Leave your email address at [khiip.com](https://khiip.com), and Khiip emails you when it opens.
+
+## Using an earlier version?
+
+The versions released in June and July 2026 have been withdrawn. A copy you already installed keeps working, and those versions stay under the AGPL-3.0 license. Questions: support@khiip.com
